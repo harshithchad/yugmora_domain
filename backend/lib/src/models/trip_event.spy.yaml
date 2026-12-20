@@ -1,0 +1,9 @@
+class: TripEvent
+table: trip_event
+fields:
+  tripId: int
+  userId: int
+  type: String
+  cancelWindow: String?
+  timestamp: DateTime
+  reason: String?

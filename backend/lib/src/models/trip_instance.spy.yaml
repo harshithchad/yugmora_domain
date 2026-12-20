@@ -1,0 +1,11 @@
+class: TripInstance
+table: trip_instance
+fields:
+  pairingId: int
+  date: String
+  scheduledTime: DateTime
+  status: String, default='planned'
+  seatStatus: String, default='FILLED'
+  initiator: String?
+  lateCompensationFlag: bool, default=false
+  lateExtensionUsed: bool, default=false

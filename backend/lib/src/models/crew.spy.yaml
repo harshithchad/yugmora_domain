@@ -1,0 +1,5 @@
+class: Crew
+table: crew
+fields:
+  memberIds: List<int>
+  rotationCounter: int, default=0
