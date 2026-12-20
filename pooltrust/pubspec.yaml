@@ -1,11 +1,34 @@
-name: _
-publish_to: none
+name: pool_trust
+description: A new Flutter project with Serverpod.
+
+publish_to: 'none'
+version: 1.0.0+1
 
 environment:
   sdk: '^3.12.2'
+  flutter: '^3.44.4'
 
-workspace:
-  - pooltrust_client
-  - pooltrust_server
-  - pooltrust_flutter
+resolution: workspace
 
+dependencies:
+  cupertino_icons: ^1.0.5
+  flutter:
+    sdk: flutter
+  google_fonts: ^8.1.0
+  pool_trust_client:
+    path: ../pool_trust_client
+  serverpod_auth_idp_flutter: 4.2.0
+  serverpod_flutter: 4.2.0
+
+dev_dependencies:
+  flutter_lints: '>=3.0.0 <7.0.0'
+  flutter_test:
+    sdk: flutter
+
+dependency_overrides:
+  flutter_secure_storage: ^10.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/config.json

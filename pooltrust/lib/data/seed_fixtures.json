@@ -1,0 +1,53 @@
+{
+  "corridor": "Moula Ali → Secunderabad Junction",
+  "simulatedDelayMinutes": 8,
+  "delayHistoryMinutes": [4, 6, 8, 12, 7, 5, 9, 11, 6, 8],
+  "standbyRiders": {
+    "tier1": [
+      {
+        "id": "b1",
+        "name": "Kiran",
+        "detourDeltaMin": 3,
+        "reliabilityScore": 91,
+        "pickupPoint": "Moula Ali Kaman"
+      },
+      {
+        "id": "b2",
+        "name": "Meena",
+        "detourDeltaMin": 5,
+        "reliabilityScore": 86,
+        "pickupPoint": "Tarnaka X Roads"
+      }
+    ],
+    "tier2": [
+      {
+        "id": "b3",
+        "name": "Rohan",
+        "detourDeltaMin": 7,
+        "reliabilityScore": 94,
+        "pickupPoint": "Mettuguda Metro"
+      },
+      {
+        "id": "b4",
+        "name": "Sneha",
+        "detourDeltaMin": 9,
+        "reliabilityScore": 82,
+        "pickupPoint": "Habsiguda"
+      }
+    ]
+  },
+  "routePoints": [
+    { "label": "Moula Ali Housing Board", "lat": 17.4660, "lng": 78.5565 },
+    { "label": "Moula Ali Kaman", "lat": 17.4612, "lng": 78.5498 },
+    { "label": "ECIL X Roads", "lat": 17.4701, "lng": 78.5670 },
+    { "label": "Neredmet", "lat": 17.4718, "lng": 78.5380 },
+    { "label": "Malkajgiri", "lat": 17.4485, "lng": 78.5290 },
+    { "label": "Safilguda", "lat": 17.4562, "lng": 78.5345 },
+    { "label": "Anandbagh", "lat": 17.4510, "lng": 78.5372 },
+    { "label": "Tarnaka X Roads", "lat": 17.4283, "lng": 78.5320 },
+    { "label": "Mettuguda Metro", "lat": 17.4354, "lng": 78.5205 },
+    { "label": "Chilkalguda", "lat": 17.4295, "lng": 78.5085 },
+    { "label": "Secunderabad East", "lat": 17.4337, "lng": 78.5018 },
+    { "label": "Secunderabad Junction", "lat": 17.4344, "lng": 78.5013 }
+  ]
+}
