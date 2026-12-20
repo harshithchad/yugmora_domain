@@ -1,0 +1,10 @@
+class: CommuteTemplate
+table: commute_template
+fields:
+  userId: int
+  originZone: String
+  destinationZone: String
+  windowStart: String
+  windowEnd: String
+  daysOfWeek: List<int>
+  rideType: String

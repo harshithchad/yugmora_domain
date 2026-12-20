@@ -1,0 +1,7 @@
+class: Pairing
+table: pairing
+fields:
+  driverId: int
+  riderIds: List<int>
+  templateId: int
+  status: String, default='active'

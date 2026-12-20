@@ -1,0 +1,11 @@
+class: CancellationProof
+table: cancellation_proof
+fields:
+  tripId: int
+  userId: int
+  reasonCode: String
+  proofHash: String
+  notes: String?
+  status: String, default='PENDING_REVIEW'
+  provisionalPenaltyHeld: bool, default=true
+  submittedAt: DateTime
